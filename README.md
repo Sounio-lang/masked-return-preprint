@@ -8,8 +8,14 @@ During one self-compilation of a frozen Sounio compiler, changing the return val
 
 ## Read and verify
 
-Run `sha256sum -c SHA256SUMS` to verify the archived PDF. To render a separate copy with Typst 0.15.2, run `typst compile preprint.typ rebuilt.pdf`. The manuscript uses Libertinus Serif and Lato.
+Run `sha256sum -c SHA256SUMS` to verify the PDF in this checkout. To render a separate copy with Typst 0.15.2, run `typst compile preprint.typ rebuilt.pdf`. The manuscript uses Libertinus Serif and Lato.
 
 ## Citation and data
 
-[CITATION.cff](CITATION.cff) describes the manuscript. The [Zenodo metadata](.zenodo.json) links the preprint to its supplementary dataset using `isSupplementedBy`. The dataset has its own DOI, [10.5281/zenodo.25806934](https://doi.org/10.5281/zenodo.25806934). Its [repository](https://github.com/Sounio-lang/masked-return-evidence) contains instructions for replaying the experiment.
+Agourakis, D. C. (2026). *A masked return in the self-compilation of Sounio* (Version 0.2) [Preprint]. Zenodo. [10.5281/zenodo.25809583](https://doi.org/10.5281/zenodo.25809583)
+
+The PDF on `main` adds the preprint DOI to the first page. The [v0.2 release](https://github.com/Sounio-lang/masked-return-preprint/releases/tag/v0.2) preserves the original PDF.
+
+For the traces and replay materials, cite the [evidence dataset](https://github.com/Sounio-lang/masked-return-evidence) separately. Its v0.2 DOI is [10.5281/zenodo.25806934](https://doi.org/10.5281/zenodo.25806934).
+
+[CITATION.cff](CITATION.cff) provides the preferred citation. The concept DOI for all preprint versions is [10.5281/zenodo.25809582](https://doi.org/10.5281/zenodo.25809582).

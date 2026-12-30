@@ -3,6 +3,11 @@ message: Please cite the preprint using the preferred citation below. Cite the a
   evidence dataset separately.
 title: A masked return in the self-compilation of Sounio
 version: '0.2'
+doi: 10.5281/zenodo.25809583
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25809582
+  description: Zenodo concept DOI for all versions
 authors:
 - given-names: Demetrios C.
   family-names: Agourakis
@@ -17,7 +22,9 @@ keywords:
 - mutation testing
 - Sounio
 preferred-citation:
-  type: unpublished
+  type: article
+  status: preprint
+  doi: 10.5281/zenodo.25809583
   title: A masked return in the self-compilation of Sounio
   authors:
   - given-names: Demetrios C.
@@ -27,4 +34,14 @@ preferred-citation:
     orcid: https://orcid.org/0009-0001-8671-8878
   year: 2026
   notes: Preprint, version 0.2
-  url: https://github.com/Sounio-lang/masked-return-preprint
+  url: https://doi.org/10.5281/zenodo.25809583
+references:
+- type: data
+  title: Evidence for A masked return in the self-compilation of Sounio
+  authors:
+  - given-names: Demetrios C.
+    family-names: Agourakis
+    orcid: https://orcid.org/0009-0001-8671-8878
+  year: 2026
+  version: '0.2'
+  doi: 10.5281/zenodo.25806934
