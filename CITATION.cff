@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: Please cite the preprint using the preferred citation below. Cite the associated
+  evidence dataset separately.
+title: A masked return in the self-compilation of Sounio
+version: '0.2'
+authors:
+- given-names: Demetrios C.
+  family-names: Agourakis
+  affiliation: Biomaterials and Regenerative Medicine Post-Graduate Program, Pontifícia
+    Universidade Católica de São Paulo (PUC-SP), Sorocaba, SP, Brazil
+  orcid: https://orcid.org/0009-0001-8671-8878
+url: https://github.com/Sounio-lang/masked-return-preprint
+keywords:
+- self-hosting
+- compiler testing
+- execution traces
+- mutation testing
+- Sounio
+preferred-citation:
+  type: unpublished
+  title: A masked return in the self-compilation of Sounio
+  authors:
+  - given-names: Demetrios C.
+    family-names: Agourakis
+    affiliation: Biomaterials and Regenerative Medicine Post-Graduate Program, Pontifícia
+      Universidade Católica de São Paulo (PUC-SP), Sorocaba, SP, Brazil
+    orcid: https://orcid.org/0009-0001-8671-8878
+  year: 2026
+  notes: Preprint, version 0.2
+  url: https://github.com/Sounio-lang/masked-return-preprint
