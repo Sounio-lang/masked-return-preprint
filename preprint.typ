@@ -6,7 +6,7 @@
 #set heading(numbering: "1.")
 #show raw: set text(size: .87em)
 #let note(body)=block(inset: (x:10pt,y:8pt),fill:rgb("#f0f5f5"),width:100%,body)
-#text(font:"Lato",size:10pt)[Systems research preprint · Version 0.2 · 11 December 2026#h(1fr)#link("https://doi.org/10.5281/zenodo.25809583")[DOI 10.5281/zenodo.25809583]]
+#text(font:"Lato",size:10pt)[Systems research preprint · Version 0.2.1 · 31 December 2026#h(1fr)#link("https://doi.org/10.5281/zenodo.25809582")[Concept DOI 10.5281/zenodo.25809582]]
 #v(6pt)
 #text(font:"Lato",size:27pt,weight:"bold",fill:rgb("#193c49"))[A masked return in the\ self-compilation of Sounio]
 #v(5pt)

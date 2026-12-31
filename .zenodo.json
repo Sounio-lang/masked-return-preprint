@@ -2,7 +2,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "title": "A masked return in the self-compilation of Sounio",
-  "version": "0.2",
+  "version": "0.2.1",
   "creators": [
     {
       "name": "Agourakis, Demetrios C.",
@@ -11,7 +11,7 @@
     }
   ],
   "language": "eng",
-  "description": "<p>During self-compilation of a frozen Sounio compiler, a routine-return trace distinguished two builds that emitted identical executables. We changed one byte in a separate AMD64 compiler copy so that <code>compile_expr</code> returned one in place of zero. The first observed difference was event 3: the recursive call compiling the index in <code>buf[off as usize]</code> returned to the closing bracket. Across 6,982 calls, every return status changed. In paired executions from source-reference states, all five caller-visible buffers agreed byte for byte at every return. All 29 direct call sites in the frozen binary immediately overwrite the return register. This accounts for the masking observed in the native runs: both compilers emitted the same 97,576-byte executable. The artifact contains the seed binary, build receipt, call-site disassembly, native traces and checks for replaying this positive control.</p><p>Reproducibility materials and execution traces: <a href=\"https://doi.org/10.5281/zenodo.25806934\">10.5281/zenodo.25806934</a>.</p>",
+  "description": "<p><a href=\"https://github.com/Sounio-lang/masked-return-preprint/releases/download/v0.2.1/Sounio-masked-return-v0.2.1.pdf\">Read the preprint (PDF, v0.2.1)</a></p><p>During self-compilation of a frozen Sounio compiler, a routine-return trace distinguished two builds that emitted identical executables. We changed one byte in a separate AMD64 compiler copy so that <code>compile_expr</code> returned one in place of zero. The first observed difference was event 3: the recursive call compiling the index in <code>buf[off as usize]</code> returned to the closing bracket. Across 6,982 calls, every return status changed. In paired executions from source-reference states, all five caller-visible buffers agreed byte for byte at every return. All 29 direct call sites in the frozen binary immediately overwrite the return register. This accounts for the masking observed in the native runs: both compilers emitted the same 97,576-byte executable. The artifact contains the seed binary, build receipt, call-site disassembly, native traces and checks for replaying this positive control.</p><p>Reproducibility materials and execution traces: <a href=\"https://doi.org/10.5281/zenodo.25806934\">10.5281/zenodo.25806934</a>.</p>",
   "keywords": [
     "self-hosting",
     "compiler testing",
