@@ -12,7 +12,7 @@ Run `sha256sum -c SHA256SUMS` to verify the PDF in this checkout. To render a se
 
 ## Citation and data
 
-Agourakis, D. C. (2026). *A masked return in the self-compilation of Sounio* (Version 0.2.1) [Preprint]. Zenodo. [10.5281/zenodo.25809582](https://doi.org/10.5281/zenodo.25809582)
+Agourakis, D. C. (2026). *A masked return in the self-compilation of Sounio* (Version 0.2.1) [Preprint]. Zenodo. [10.5281/zenodo.25845077](https://doi.org/10.5281/zenodo.25845077)
 
 The v0.2.1 PDF displays the concept DOI on page one. The [v0.2 release](https://github.com/Sounio-lang/masked-return-preprint/releases/tag/v0.2) preserves the original PDF ([v0.2 DOI](https://doi.org/10.5281/zenodo.25809583)).
 
